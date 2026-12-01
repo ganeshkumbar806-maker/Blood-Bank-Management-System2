@@ -1,0 +1,1 @@
+</main><footer>© <?=date('Y')?> LifeConnect · Donate blood, share life.</footer></body></html>
